@@ -14,13 +14,13 @@ the pulses set out six frames sooner, and everything lands.
 
 - 24 frames a second, landscape 16:9. Six frames last 0.25 seconds. Positions are percentages of the frame: x from
   the left, y from the top.
-- Amber keeps the left side and teal keeps the right. They never swap sides.
+- Until first contact, amber keeps the left and teal keeps the right.
 - The **meeting point** is on the centre line, x 50. Rings, type and Hana's thin search line can cross the
   centre. The amber and teal tips first touch each other at x 50, y 80 on note four in Scene 04, at 41.00.
 - The motif is always four turns or four notes, one second apart.
 - Reserve y 86 to y 94 for level, high-contrast captions. Each timed narration line in Scenes 01–03 is also its
   exact caption. Clear the band in the pauses and for Scenes 04 and 05.
-- The light never flares more than once a second, so the film is comfortable to watch.
+- Keep the flares one second apart and check their brightness in the final cut.
 - Nobody claims UBAI in this film, so the UBAI coin does not appear.
 
 ### Across the cuts

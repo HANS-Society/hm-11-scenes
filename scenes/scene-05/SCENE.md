@@ -80,8 +80,8 @@ The credit as it must look from 47.00 to 52.25 seconds.
 - **Tile:** the official HANS tile, unchanged, centred at x 50, y 42 and 26 per cent of the frame height. The white
   symbol stays whole inside the full midnight square. A fine ice-blue rim light sits just outside the tile's own
   edge.
-- **Line one:** “Powered by” at y 62, in the film's clean sans serif, between two thin rules. Each rule ends in a
-  small diamond on the side nearest the words, echoing the diamond at the centre of the HANS symbol.
+- **Line one:** “Powered by” at y 62 in the film's clean white sans serif. Give the capitals at least 5 per cent
+  of frame height. Two thin rules end in small diamonds on the side nearest the words. Keep both clear of the type.
 - **Line two:** “HANS Society” at y 72 in Unbounded Bold, about 48 per cent of the frame width. Its gradient runs
   from almost white at the top to icy blue at the bottom.
 - **Action:** only the light behind moves. On 47.00, 48.00, 49.00 and 50.00 one soft crest leaves the centre and
@@ -107,7 +107,7 @@ The credit as it must look from 47.00 to 52.25 seconds.
 
 ### Narration
 
-No narration.
+- **45.00–53.00 seconds** — No narration.
 
 The close plays on music and picture alone, from 45.00 to 53.00 seconds.
 
@@ -117,8 +117,9 @@ The close plays on music and picture alone, from 45.00 to 53.00 seconds.
 |---|---|---|---|
 | “Powered by HANS Society”, with the HANS tile | 47.00 | 52.25 | 53.00 |
 
-The four words are whole and still for 5.25 seconds, enough to read them more than once on a phone with the sound
-off. No other words appear in this scene. The caption band stays empty.
+The four words hold still for 5.25 seconds, including the first 0.75 seconds of Shot 5.4 while only the
+background and rim fade. Check the smaller “Powered by” at phone size on mute before locking the type.
+No other words appear here. The caption band stays empty.
 
 ### Sound and music
 
