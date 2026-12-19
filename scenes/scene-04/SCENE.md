@@ -23,8 +23,8 @@ the beam arrived and came six frames late. Here it sets out six frames before, a
 
 ### Hardest shot, sketched first
 
-The contact frame at 41.00 seconds, the last beat of Shot 4.3 and the first frame of Shot 4.4. Chat, score and
-trails each have their own band, so the eye can read all three at once.
+The contact frame at 41.00 seconds opens Shot 4.4. Chat, score and trails each have their own band, so the eye
+can read all three at once.
 
 ```text
 +--------------------------------------------------------------------+
@@ -74,10 +74,10 @@ trails each have their own band, so the eye can read all three at once.
 - **The score:** from 37.25 to 37.75 four unlit bars draw in the open dark below the chat, with the small words
   “four notes” under them. They are a picture of the music, not a control. Show no play button, time counter, file
   name, attachment icon or message box. Bar heights follow the tune: low, higher, highest, then one step down.
-- **Action:** the beam starts to turn again at 37.50. Each teal pulse sets out six frames early. At 38.00, 39.00 and
-  40.00 five things share one frame: the beam faces right, the ring opens on its tip, the beam flares, the next bar
-  lights and the note sounds. Lit bars stay lit. Between notes the beam swings up behind the chat and down out of
-  frame, dim, and brightens only as it comes round to the right.
+- **Action:** the beam starts to turn again at 37.50. Send the pulses at 37.75, 38.75, 39.75 and 40.75, each six
+  frames before its note. At 38.00, 39.00 and 40.00 the beam faces right and flares as the ring opens on its tip,
+  the next bar lights and the note sounds. Lit bars stay lit. Between notes let the beam turn clockwise as in
+  Scene 01, dim on the way down, then up behind the chat and bright again as it faces right.
 - **Closing the gap:** both trails move in after each note. Measured as the ring lands, the space between their tips
   is 32 per cent of the frame width on note one, 22 on note two and 12 on note three. The rings touch the beam. The
   trails do not touch yet.
@@ -89,10 +89,10 @@ trails each have their own band, so the eye can read all three at once.
 ### Shot 4.4 · 41.00–42.50 seconds · First contact
 
 - **Framing:** exactly the same locked frame.
-- **Action:** on 41.00 the fourth bar lights, the fourth note sounds and the two tips meet at x 50, the centre line
-  that has been empty since the first second of the film. The beam stops turning on this frame. One soft white flare
-  opens there. Then the contact holds for 36 frames. The tips press together and tremble slightly. They do not
-  cross, wrap or change colour yet.
+- **Action:** at 41.00 the fourth ring opens on the right-facing beam as the fourth bar lights and the fourth
+  note sounds. On that frame the tips finally touch at x 50, y 80 in one soft white flare. Stop the turn.
+  Hold contact for 36 frames. The tips press together and tremble slightly. They do not cross, wrap or change
+  colour yet.
 - **On mute:** four lit bars, one closed gap and one bright point tell the story with no sound.
 - **Look here:** the point of contact, the moment the film has been promising since the first miss.
 - **Transition:** no cut. The strands begin to move at 42.50.
@@ -111,7 +111,7 @@ trails each have their own band, so the eye can read all three at once.
 
 ### Narration
 
-No narration.
+- **32.00–45.00 seconds** — No narration.
 
 The exchange lands on its own, from 32.00 to 45.00 seconds. The two messages are read, never spoken.
 
@@ -124,8 +124,9 @@ The exchange lands on its own, from 32.00 to 45.00 seconds. The two messages are
 | “Then it has been waiting for these.” | 36.00 | 43.50 | Tomas's reply |
 | “four notes” | 37.75 | 43.50 | Small, under the four bars |
 
-Mira's message has three and a half seconds alone. Tomas's reply has two full seconds before the first note. Both
-stay up until the contact has been held.
+Mira's message has 3.75 seconds alone, including the quarter second across the cut at 35.75. Tomas's reply has
+two full seconds before the first note. Both stay legible through the held contact. The lettering starts to
+dissolve at 42.75 and clears by 43.50.
 
 ### Sound and music
 
