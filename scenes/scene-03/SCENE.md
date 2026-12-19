@@ -16,10 +16,10 @@ are shorter than those around the first, and the sound climbs, until everything 
 |---|---|---|
 | 18.00 | Two cards drifting into focus | The same two cards, sharp, side by side |
 | 21.50 | Cards fading, the line between them already gone | Amber-edged panel, left of centre, opening |
-| 25.25 | Mira's whole request | Closer on the same button and the line beneath it |
-| 26.75 | Empty dark, a thin amber edge leaving at far left | Teal-edged panel, right of centre, opening |
-| 30.50 | Tomas's whole request | Closer on the same button and the line beneath it |
-| 31.50 | Teal fingertip pressing yes | Two empty panels sliding in from left and right |
+| 25.25 | Mira's whole request | Closer on the choice, with the question still in view |
+| 26.75 | Six frames of empty dark | Teal-edged panel, right of centre, opening |
+| 30.50 | Tomas's whole request | Closer on the choice, with the question still in view |
+| 31.50 | Teal fingertip reaching the button | Cut on the click to two empty panels |
 | 32.00 | One panel, “Mira” and “Tomas” at its top | The same panel and names, opening as the chat in Scene 04 |
 
 ### Hardest shot, sketched first
@@ -27,7 +27,7 @@ are shorter than those around the first, and the sound climbs, until everything 
 Shot 3.6, from 31.50 to 32.00 seconds. It has twelve frames to say “both agreed, so now you may know”.
 
 ```text
-  31.50  second yes, silence     31.71  edges meet              31.75  both names, same frame
+  31.50  second yes, silence     five frames later              31.75  both names, same frame
 
 +------------------------+   +------------------------+   +------------------------+
 |                        |   |                        |   |                        |
@@ -56,8 +56,9 @@ Shot 3.6, from 31.50 to 32.00 seconds. It has twelve frames to say “both agree
 
 - **Framing:** one amber-edged panel, left of centre at x 42, filling about 60 per cent of the width. Nothing teal
   is in frame.
-- **Layout:** Hana's portrait, small and still, sits at the top left beside her question. The button is below it.
-  The line about names sits directly under the button.
+- **Layout:** Hana's small, still portrait sits beside the question. Give “Introduce you?” its own line. Put
+  the button below it and the privacy line just under the button. Keep the panel above y 82, clear of the
+  narrator's caption. Use these same line breaks in both requests.
 - **Camera:** locked, so the words can be read.
 - **Action:** the panel opens in six frames and all its words are up at 21.75. They then hold without moving.
 - **Look here:** the question, then the button, then the line beneath it: what is asked, how to agree and what stays
@@ -66,7 +67,8 @@ Shot 3.6, from 31.50 to 32.00 seconds. It has twelve frames to say “both agree
 
 ### Shot 3.3 · 25.25–26.75 seconds · The first yes
 
-- **Framing:** close on the button and the line beneath it. Both stay fully in frame.
+- **Framing:** move closer to the button but retain the question and privacy line in full. Keep the type level
+  and the same line breaks through the cut. Bring the finger in below the text.
 - **Action:** the amber fingertip from Scene 02 comes in from the left and presses “Yes, introduce us” at 26.00. The
   button brightens. No new words appear. At 26.25 the panel folds into a single thin amber edge, which slides away
   to the left. From 26.50 the frame is dark.
@@ -86,18 +88,19 @@ Shot 3.6, from 31.50 to 32.00 seconds. It has twelve frames to say “both agree
 
 ### Shot 3.5 · 30.50–31.50 seconds · The second yes
 
-- **Framing:** close on the button and the line beneath it, matching Shot 3.3.
-- **Action:** a fingertip drawn in teal grains comes in from the right and presses “Yes, introduce us” on 31.50. The
-  press is the last thing in the shot.
+- **Framing:** match Shot 3.3. Hold the entire question, button and privacy line right to the click.
+- **Action:** a fingertip drawn in teal grains comes in from the right. It reaches “Yes, introduce us” on the
+  last frame. The click at 31.50 confirms the choice on the cut.
 - **Look here:** the fingertip closing on the button, because this is the yes that completes the pair.
 - **Transition:** cut on the press, into silence.
 
 ### Shot 3.6 · 31.50–32.00 seconds · Two names
 
 - **Framing:** wide and level, centred on x 50.
-- **Action:** the amber-edged panel slides in from the left and the teal-edged panel from the right. Both are empty.
-  They meet at 31.71 and become one panel. Its left edge stays amber and its right edge stays teal, and the colours
-  do not mix. At 31.75 “Mira” appears at the top left and “Tomas” at the top right, on the same frame.
+- **Action:** at 31.50 bring in two empty panels. Slide amber from the left and teal from the right. Five frames
+  after the click their edges meet. Keep the colours on their own sides. On the sixth frame after the click,
+  at 31.75, reveal “Mira” at top left and “Tomas” at top right together. Hold for the remaining six frames and
+  through the opening of the chat. The two trails stay apart.
 - **Camera:** locked.
 - **Look here:** the seam at the centre, then the pair of names above it. They are what the two yeses have earned.
 - **Transition:** no visible cut at 32.00. The names stay exactly where they are as the chat opens beneath them.
@@ -115,8 +118,9 @@ panel.
 - **23.50–25.75 seconds** — “No names until you both say yes.”
 - **25.75–32.00 seconds** — No narration.
 
-The voice finishes before the first yes. The second request plays without any voice, so viewers can read the repeat
-in peace. All three lines in the film take about 14 seconds together, inside the 15 the signed story allows.
+Break the first caption at the comma after “share”. The second fits on one line and clears six frames before the tap.
+The second request plays without a voice. The three narrator passages in Scenes 01–03 total 13.25 seconds of
+speech, or 13.75 including the breath at 23.00.
 
 ### On-screen words, separate from the narration
 
@@ -125,16 +129,17 @@ in peace. All three lines in the film take about 14 seconds together, inside the
 | “Intro approved” | 18.00 | 21.50 | Top of both cards |
 | “Silent film. Needs a sound.” | 18.00 | 21.50 | Left card |
 | “Four notes. Needs a picture.” | 18.00 | 21.50 | Right card |
-| “A member has four notes for your film. Introduce you?” | 21.75 | 25.25 | Mira's panel |
+| “A member has four notes for your film. Introduce you?” | 21.75 | 26.25 | Mira's panel |
 | “Yes, introduce us” | 21.75 | 26.25 | Mira's button |
 | “Names stay hidden until you both say yes.” | 21.75 | 26.25 | Under Mira's button |
-| “A member has a film for your four notes. Introduce you?” | 27.00 | 30.50 | Tomas's panel |
+| “A member has a film for your four notes. Introduce you?” | 27.00 | 31.50 | Tomas's panel |
 | “Yes, introduce us” | 27.00 | 31.50 | Tomas's button |
 | “Names stay hidden until you both say yes.” | 27.00 | 31.50 | Under Tomas's button |
 | “Mira” and “Tomas” | 31.75 | Stay up into Scene 04 | Top of the joined panel |
 
-Each question has three and a half seconds. Each line about names has four and a half. Those times come from reading
-on mute, with the repeat given as long as the original.
+Each complete request stays legible for 4.50 seconds. Only the offer changes. The repeated button and the line
+about names stay in the same place within each panel. Test the first request on mute for the full 4.25 seconds
+before the tap. A viewer should be able to say what is being offered and who is still anonymous.
 
 ### Sound and music
 
@@ -153,5 +158,6 @@ on mute, with the repeat given as long as the original.
   it here.
 - **The fingertips:** the signed story has a finger tap each yes. Here the fingers are drawn in amber and teal
   grains, so no real hand breaks the world of light. Please confirm.
-- **Live product:** check the button and the line beneath it against the current introduction flow before
-  production.
+- **Screen accuracy.** The current interface offers “Yes, introduce us” and “Not now”. The stylised close views
+  follow the chosen action. The prompts and privacy line are film copy. Keep the choice voluntary and have the
+  author approve this simplification before production.

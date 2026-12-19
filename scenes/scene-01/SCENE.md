@@ -14,12 +14,13 @@ the pulses set out six frames sooner, and everything lands.
 
 - 24 frames a second, landscape 16:9. Six frames last 0.25 seconds. Positions are percentages of the frame: x from
   the left, y from the top.
-- Amber keeps the left side and teal keeps the right. They never swap sides.
-- The **meeting point** sits on the vertical centre line, x 50. It stays empty until note four in Scene 04, at
-  41.00.
+- Until first contact, amber keeps the left and teal keeps the right.
+- The **meeting point** is on the centre line, x 50. Rings, type and Hana's thin search line can cross the
+  centre. The amber and teal tips first touch each other at x 50, y 80 on note four in Scene 04, at 41.00.
 - The motif is always four turns or four notes, one second apart.
-- The band from y 86 to y 94 is kept clear for narration captions.
-- The light never flares more than once a second, so the film is comfortable to watch.
+- Reserve y 86 to y 94 for level, high-contrast captions. Each timed narration line in Scenes 01–03 is also its
+  exact caption. Clear the band in the pauses and for Scenes 04 and 05.
+- Keep the flares one second apart and check their brightness in the final cut.
 - Nobody claims UBAI in this film, so the UBAI coin does not appear.
 
 ### Across the cuts
@@ -38,8 +39,8 @@ Shot 1.1 at 0.75 seconds. If this frame reads as “just too late” with the so
 ```text
 +--------------------------------------------------------------------+
 |                                                                    |
-|     [Intro approved]                          [Intro approved]     |
-|      1.50 to 2.50                              2.75 to 3.75        |
+|                                                                    |
+|                                                                    |
 |                                                                    |
 |          AMBER HUB            ((  ))                 TEAL TRAIL    |
 |              O             ring opens on    < - - -     ~~~~       |
@@ -65,9 +66,10 @@ Shot 1.1 at 0.75 seconds. If this frame reads as “just too late” with the so
 - **The miss:** a teal pulse leaves the right-hand trail on each flare. Its ring opens at the meeting point at 0.75,
   1.75, 2.75 and 3.75. By then the beam points straight down. Each ring opens on nothing and fades within half a
   second.
-- **Cards:** at 1.50 a thin, soft-edged card lifts off the amber tip and hangs level above the hub until 2.50. At
-  2.75 a matching card appears above the teal trail until 3.75. Both read “Intro approved”. They stay upright while
-  the beam turns, and they are never up together.
+- **Cards:** leave the first miss bare. At 1.50 a soft-edged card lifts off the amber tip and hangs level above
+  the hub until 2.50. At 2.75 a matching card appears above the teal trail until 3.75. Both read “Intro approved”.
+  They stay upright as the beam turns and are never up together. Each belongs to one member's own intro. Save the
+  two decisions about meeting for Scene 03.
 - **Look here:** left to the flare, then centre to the empty ring. Four repeats teach the pattern that the ending
   will put right.
 - **Transition:** cut at 4.00. Ring four is still widening and its edge passes through the next shot.
@@ -87,8 +89,9 @@ Shot 1.1 at 0.75 seconds. If this frame reads as “just too late” with the so
 
 - **Framing:** medium wide. Amber drifts back to the left, teal to the far right, dimming as it goes. The question
   sits in the lower third at y 70, starting at x 18, in white letters about 5.5 per cent of the frame height.
-- **Action:** the question types out from 5.00 to 7.00, five characters every six frames. The complete line then
-  holds while a cursor blinks twice, at 7.00 and 7.50.
+- **Action:** from 5.00 to 7.00 type one character on each of the first five frames of every six, counting spaces.
+  That puts all 40 characters on screen in 48 frames. Hold the full question through the cursor blinks at 7.00
+  and 7.50. Keep the letters still until 8.00.
 - **Camera:** still until 7.50, so the typing is easy to read. It then tilts down after the amber trail, which
   curves towards one soft glow at the bottom centre. The glow has no words and no mark yet.
 - **Look here:** along the sentence, to the cursor, then down the amber curve to the glow, so the eye is already
@@ -107,7 +110,8 @@ after the first late note, so that miss is heard in the clear, and it ends as th
 - **1.00–5.00 seconds** — “Somewhere out there is the one person with what you're missing.”
 - **5.00–8.00 seconds** — No narration.
 
-If the recorded read runs past 5.25 seconds, trim the words. Do not slow the picture.
+Break the caption after “one person” and clear both lines at 5.00 as the question starts. If the recorded read
+spills into the typing, take a trim back to the author before changing the signed line.
 
 ### On-screen words, separate from the narration
 
